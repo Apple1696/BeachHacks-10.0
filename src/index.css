@@ -138,12 +138,21 @@
     --color-title-fill: #FFFFFF;
     --color-title-outline: #064273;
     --color-title-shadow: #1DA2D8;
+    --color-about-note: #167B8D;
+    --color-about-alert: #DA1D1D;
+    --color-about-bubble-text: #DEF3F6;
     --color-date-shadow: #1DA2D8;
     --color-sky-top: #5EC6D5;
     --color-sky-bottom: #D9F1F5;
+    --background-image-about: linear-gradient(
+        180deg,
+        #C8EAF8 0%,
+        #7FCDFF 100%
+    );
     --color-ocean-surface: #7FCDFF;
     --color-ocean-depth: #064273;
     --color-ocean-foam: #CCECF7;
+    --color-about-bubble-shadow: #06427340;
     --background-image-sky: linear-gradient(
         180deg,
         var(--color-sky-top) 0%,
