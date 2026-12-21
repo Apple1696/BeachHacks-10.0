@@ -154,6 +154,26 @@
         #C8EAF8 0%,
         #7FCDFF 100%
     );
+    --background-image-prizes: linear-gradient(
+        180deg,
+        #62A8D6 0%,
+        #488EC0 100%
+    );
+    --background-image-judges: linear-gradient(
+        180deg,
+        #478CBE 0%,
+        #286094 100%
+    );
+    --background-image-sponsors: linear-gradient(
+        180deg,
+        #265E92 0%,
+        #1C4266 100%
+    );
+    --background-image-faq: linear-gradient(
+        180deg,
+        #1C4D80 0%,
+        #1B2F37 100%
+    );
     --color-ocean-surface: #7FCDFF;
     --color-ocean-depth: #064273;
     --color-ocean-foam: #CCECF7;
