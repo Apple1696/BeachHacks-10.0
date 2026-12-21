@@ -2,6 +2,8 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
+@import "@fontsource-variable/pixelify-sans";
+@import "@fontsource/silkscreen/400.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -131,9 +133,22 @@
 
 /* Custom theme DO NOT DELETE */
 @theme inline {
+    --font-pixelify: 'Pixelify Sans Variable', sans-serif;
+    --font-silkscreen: 'Silkscreen', sans-serif;
+    --color-title-fill: #FFFFFF;
+    --color-title-outline: #064273;
+    --color-title-shadow: #1DA2D8;
+    --color-date-shadow: #1DA2D8;
+    --color-sky-top: #5EC6D5;
+    --color-sky-bottom: #D9F1F5;
     --color-ocean-surface: #7FCDFF;
     --color-ocean-depth: #064273;
     --color-ocean-foam: #CCECF7;
+    --background-image-sky: linear-gradient(
+        180deg,
+        var(--color-sky-top) 0%,
+        var(--color-sky-bottom) 100%
+    );
     --background-image-ocean-upper: linear-gradient(
         180deg,
         var(--color-ocean-surface) 0%,
