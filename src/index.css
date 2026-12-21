@@ -144,6 +144,11 @@
     --color-date-shadow: #1DA2D8;
     --color-sky-top: #5EC6D5;
     --color-sky-bottom: #D9F1F5;
+    --background-image-tracks: linear-gradient(
+        180deg,
+        #7DB6DA 0%,
+        #66AAD6 100%
+    );
     --background-image-about: linear-gradient(
         180deg,
         #C8EAF8 0%,

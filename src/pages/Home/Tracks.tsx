@@ -1,5 +1,5 @@
 function Tracks() {
-  return null
+  return <section id="tracks" className="relative min-h-svh bg-tracks" />
 }
 
 export default Tracks
